@@ -1,6 +1,6 @@
 # Equality case of Hadwiger's covering problem in R^3: bodies with seven antipodal points
 
-**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.1, 25 November 2026. A working draft: it will be revised.
+**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.2, 25 November 2026. A working draft: it will be revised.
 
 `NOTE.md` is a self-contained note. It builds on the theorem of Aiger, Har-Peled and Zuzic (arXiv:2611.32334) that
 every convex body K in R^3 has illumination number I(K) <= 8, and studies the open equality case: is I(K) = 8 only for
@@ -21,12 +21,22 @@ parallelepipeds?
 * Self-contained proofs of the known classification of 6-, 7- and 8-point antipodal sets in R^3 (Danzer-Grunbaum
   1962; Schurmann-Swanepoel 2006) are in Appendix A, credited as known.
 
+## Part II (added in v0.2)
+
+`PART2.md` proves **Theorem FOUR**: let K be a convex 3-polytope and P a parallelepiped containing K and touching it on
+all six facets, with at least four vertices of P in K. Under one side condition (needed only when those vertices are
+exactly two opposite parallel edges of P: K must contain full-length chords in the other two edge directions, which
+holds whenever P has minimal volume), I(K) <= 7 unless K = P. For five or more vertices this holds for all convex
+bodies. With the bound I <= 8 of arXiv:2611.32334, the equality case therefore holds for every polytope whose
+minimal-volume circumscribed parallelepiped has at least four of its vertices in the polytope. The side condition
+cannot be dropped (an explicit example is given).
+
 ## What is not proved
 
 * EQ7, and hence the equality case itself.
 * HARD7, GD7, AP_7, DROP2 (open problems, Section 7.4).
-* Further partial results towards EQ7 are in preparation and are **left out**, because they have not been
-  independently checked.
+* EQ7 for polytopes whose circumscribed parallelepipeds all have at most three vertices in the polytope, and for
+  general convex bodies beyond the cases covered below.
 * No formal (Lean) verification of anything in the note.
 
 ## How to check
@@ -53,6 +63,7 @@ The author-side computations quoted as evidence in Section 7.5 of the note are n
 ## Files
 
 * `NOTE.md` - the note (draft v0.1; a few bibliographic details are marked "to be verified").
+* `PART2.md` - Part II (draft v0.2).
 * `README.md` - this file.
 * `scripts/` - copies of the referees' exact checkers, with `RUN.md`.
 

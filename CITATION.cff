@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this note, please cite this repository."
 title: "The equality case of Hadwiger's covering problem in R^3 for bodies with seven antipodal points"
-version: "0.1"
+version: "0.2"
 date-released: "2026-11-25"
 abstract: >-
   Draft note. Building on the theorem of Aiger, Har-Peled and Zuzic (arXiv:2611.32334) that every convex body in R^3 has illumination number at most 8, we prove that a convex body in R^3 with seven pairwise antipodal points has illumination number exactly 7, or 8 if and only if it is a parallelepiped; this reduces the equality case to bodies with at most six pairwise antipodal points. Further results: adding a point outside the cube to such a body gives illumination number at most 6; polytopes with at most eight vertices and illumination number at least 7 have that many pairwise antipodal vertices. AI-assisted under Lee Marshall's direction; not yet read by a human expert; not peer reviewed.
