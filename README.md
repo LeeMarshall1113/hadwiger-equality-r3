@@ -1,6 +1,6 @@
 # Equality case of Hadwiger's covering problem in R^3: bodies with seven antipodal points
 
-**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.2, 25 November 2026. A working draft: it will be revised.
+**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.3, 25 November 2026. A working draft: it will be revised.
 
 `NOTE.md` is a self-contained note. It builds on the theorem of Aiger, Har-Peled and Zuzic (arXiv:2611.32334) that
 every convex body K in R^3 has illumination number I(K) <= 8, and studies the open equality case: is I(K) = 8 only for
@@ -30,6 +30,18 @@ holds whenever P has minimal volume), I(K) <= 7 unless K = P. For five or more v
 bodies. With the bound I <= 8 of arXiv:2611.32334, the equality case therefore holds for every polytope whose
 minimal-volume circumscribed parallelepiped has at least four of its vertices in the polytope. The side condition
 cannot be dropped (an explicit example is given).
+
+## Part III (added in v0.3)
+
+`PART3.md` works with shadow boundaries, building on the lemmas of arXiv:2611.32334. It proves: a criterion for a set
+of boundary points to be illuminated by one direction (every four of its points are; two points fail exactly when
+antipodal); the bound I(K) <= 2 + (number of illuminated arcs covering a shadow boundary); a cutting rule and a
+**certificate theorem** giving I(K) <= 7 when some shadow boundary is short, or contains a long segment, or has few
+vertices, or has unique normals; the **cuboctahedron theorem** (a convex body lying in a parallelepiped Q and
+containing the twelve edge midpoints of Q has I <= 7 unless it is Q); a theorem for polytopes containing three
+vertices of a parallelepiped adjacent to a common vertex; and the equality case for polytopes with at most nine
+vertices. It states the remaining problem as one inequality about illuminated arcs of shadow boundaries, with the
+computational evidence for it.
 
 ## What is not proved
 
@@ -64,6 +76,7 @@ The author-side computations quoted as evidence in Section 7.5 of the note are n
 
 * `NOTE.md` - the note (draft v0.1; a few bibliographic details are marked "to be verified").
 * `PART2.md` - Part II (draft v0.2).
+* `PART3.md` - Part III (draft v0.3).
 * `README.md` - this file.
 * `scripts/` - copies of the referees' exact checkers, with `RUN.md`.
 
