@@ -1,6 +1,6 @@
 # Equality case of Hadwiger's covering problem in R^3: bodies with seven antipodal points
 
-**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.4, 25 November 2026. A working draft: it will be revised.
+**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.4.1, 26 November 2026 (v0.4.1 adds a note to Part III: Conjecture 24.3 there is false). A working draft: it will be revised.
 
 `NOTE.md` is a self-contained note. It builds on the theorem of Aiger, Har-Peled and Zuzic (arXiv:2611.32334) that
 every convex body K in R^3 has illumination number I(K) <= 8, and studies the open equality case: is I(K) = 8 only for

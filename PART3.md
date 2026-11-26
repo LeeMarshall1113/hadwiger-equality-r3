@@ -866,6 +866,14 @@ not a parallelepiped. (Passing to general convex bodies would need the convex-bo
 is only upper semicontinuous; Part I, Section 7.3.) By Corollary 20.4 with k = floor(L/2), a sufficient condition at
 w is Lambda > 2 + (L - 2 floor(L/2)).
 
+**Note added (26 November 2026).** Conjecture 24.3 is false. There is a convex polytope with nine vertices and a
+segment-free direction w whose shadow boundary has S-length L = 7.417... (so floor(L/2) = 3) and cannot be covered by
+fewer than four lit closed arcs. That polytope has illumination number 4, so it is not a counterexample to the equality
+case, and it does not bear on Conjecture 24.1, which concerns 10 <= L < 12; it shows only that the pointwise form
+cannot be used. The example was found after this part was written and has been confirmed by two independent exact
+computations; it will be given with exact data in a later part. The evidence reported in Section 24.2 stands as a
+record of the bodies tested there.
+
 **Conjecture 24.4 (missing corner).** Let K be a convex body in R^3, Q a minimal-volume parallelepiped containing K
 (Part II, Lemma 14.1), and v a vertex of Q not in K. Then for some axis k there is a segment-free w in the open octant
 sigma(v, k) (Section 21) such that Gamma_w is covered by five lit closed arcs.
