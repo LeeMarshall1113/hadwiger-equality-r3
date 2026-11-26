@@ -1,6 +1,6 @@
 # Equality case of Hadwiger's covering problem in R^3: bodies with seven antipodal points
 
-**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.3, 25 November 2026. A working draft: it will be revised.
+**Status: AI-assisted; not yet read by a human expert; not peer reviewed.** Draft v0.4, 25 November 2026. A working draft: it will be revised.
 
 `NOTE.md` is a self-contained note. It builds on the theorem of Aiger, Har-Peled and Zuzic (arXiv:2611.32334) that
 every convex body K in R^3 has illumination number I(K) <= 8, and studies the open equality case: is I(K) = 8 only for
@@ -43,6 +43,14 @@ vertices of a parallelepiped adjacent to a common vertex; and the equality case 
 vertices. It states the remaining problem as one inequality about illuminated arcs of shadow boundaries, with the
 computational evidence for it.
 
+## Part IV (added in v0.4)
+
+`PART4.md` proves an explicit near-cube theorem: every convex body in R^3 whose Banach-Mazur distance to the cube is
+at most 1 + 1/500, and which is not a parallelepiped, is illuminated by seven explicit directions. This is an explicit
+three-dimensional case of the theorem of Livshyts and Tikhomirov (arXiv:1710.05070), who proved the statement in every
+dimension for a non-explicit neighbourhood of the cube. The constant 1/500 is not optimised. With the bound I <= 8 of
+arXiv:2611.32334, the equality case therefore also holds for all bodies in this neighbourhood.
+
 ## What is not proved
 
 * EQ7, and hence the equality case itself.
@@ -77,6 +85,7 @@ The author-side computations quoted as evidence in Section 7.5 of the note are n
 * `NOTE.md` - the note (draft v0.1; a few bibliographic details are marked "to be verified").
 * `PART2.md` - Part II (draft v0.2).
 * `PART3.md` - Part III (draft v0.3).
+* `PART4.md` - Part IV (draft v0.4).
 * `README.md` - this file.
 * `scripts/` - copies of the referees' exact checkers, with `RUN.md`.
 
